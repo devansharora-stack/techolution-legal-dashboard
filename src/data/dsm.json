@@ -1,0 +1,129 @@
+{
+  "overallStatus": {
+    "activeAssignments": 18,
+    "backlog": 0,
+    "blocked": 1,
+    "delayed": 2,
+    "onTrack": 15
+  },
+  "keyUpdates": [
+    "MSAs up for Renewal in next 2 months: IP Web, Skywater and ACS",
+    "SOW Renewals in Pipeline: iHM Renewal (pending Ryan), HC Extensions (pending Danny Ragland), Birlasoft WOs (renewal April 30, 2026)",
+    "Vendor Contracts Up for Renewal: Phoenix Lease Deed Renewal"
+  ],
+  "tasks": [
+    {
+      "id": "dsm-1",
+      "priority": "01",
+      "priorityLevel": "Medium",
+      "assignee": "Rohan",
+      "task": "GitHub and IP Sharing Restrictions Policy",
+      "description": "Get this signed by all engineers and project managers as per the list shared by the RM Team by coordinating with the HR Team.",
+      "type": "Policy",
+      "intakeStart": "2026-03-06",
+      "owner": "Kalyan",
+      "status": "Slight Delay",
+      "dueDate": "2026-04-08",
+      "blocker": "Pending on Employees and Freelancers",
+      "pathToGreen": "Gabrielle to follow-up with 3 candidates more to get this signed!"
+    },
+    {
+      "id": "dsm-2",
+      "priority": "02",
+      "priorityLevel": "Medium",
+      "assignee": "Rohan",
+      "task": "Indonesia Debt Recovery",
+      "description": "Keep a track on the updates with regards to the case of debt recovery that has been registered and initiated by HADS Law Firm.",
+      "type": "Vendor Onboarding",
+      "intakeStart": "2026-04-01",
+      "owner": "Rohan",
+      "status": "On Track",
+      "dueDate": null,
+      "blocker": "None",
+      "pathToGreen": "NA"
+    },
+    {
+      "id": "dsm-3",
+      "priority": "03",
+      "priorityLevel": "Medium",
+      "assignee": "Siddhartha",
+      "task": "Bumble - Change Order",
+      "description": "Process change order for Bumble.",
+      "type": "Compliance",
+      "intakeStart": "2026-04-01",
+      "owner": "Siddhartha",
+      "status": "On Track",
+      "dueDate": "2026-04-08",
+      "blocker": "Jim to add legal to external email chain",
+      "pathToGreen": "Once Jim adds, we can share approved CR"
+    },
+    {
+      "id": "dsm-4",
+      "priority": "04",
+      "priorityLevel": "Medium",
+      "assignee": "Rohan",
+      "task": "Process Playbook - Legal Team Guide",
+      "description": "Create legal team process playbook guide.",
+      "type": "Process Playbook",
+      "intakeStart": "2026-04-07",
+      "owner": "Rohan",
+      "status": "On Track",
+      "dueDate": "2026-04-09",
+      "blocker": null,
+      "pathToGreen": null
+    },
+    {
+      "id": "dsm-5",
+      "priority": "05",
+      "priorityLevel": "Medium",
+      "assignee": "Rohan",
+      "task": "Birlasoft - MSA",
+      "description": "Birlasoft MSA work.",
+      "type": "Contract",
+      "intakeStart": null,
+      "owner": "Rohan",
+      "status": "On Track",
+      "dueDate": null,
+      "blocker": null,
+      "pathToGreen": null
+    }
+  ],
+  "risks": [
+    {
+      "id": "risk-1",
+      "title": "Vendor Contracts Signing",
+      "action": "Mal needs to sign Karthikeyan Iyer and Nunna Leela Naveen's Freelance Contract",
+      "reason": "To ensure contract compliance",
+      "status": "Blocked",
+      "delayImpact": "Out of contract compliance",
+      "severity": "High",
+      "assignedTo": "Kalyan",
+      "eta": null,
+      "completedDate": null
+    },
+    {
+      "id": "risk-2",
+      "title": "Mohawk PSF SOW Re-sign",
+      "action": "Pending on Ash to discuss with Pad to get the SOW re-assigned.",
+      "reason": "To ensure that the SOW is in line with the deliverables and timeline of the project",
+      "status": "Big Delay",
+      "delayImpact": "Out of contract compliance",
+      "severity": "Medium",
+      "assignedTo": "Kalyan",
+      "eta": null,
+      "completedDate": null
+    },
+    {
+      "id": "risk-3",
+      "title": "Darling - Clinical Trials Project Blocked",
+      "action": "",
+      "reason": "",
+      "status": "Blocked",
+      "delayImpact": "Compliance Risk",
+      "severity": "High",
+      "assignedTo": "Mal",
+      "eta": null,
+      "completedDate": null
+    }
+  ]
+}
